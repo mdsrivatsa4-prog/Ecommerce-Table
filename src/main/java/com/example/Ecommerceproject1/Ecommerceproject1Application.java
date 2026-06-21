@@ -1,0 +1,13 @@
+package com.example.Ecommerceproject1;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Ecommerceproject1Application {
+
+	public static void main(String[] args) {
+		SpringApplication.run(Ecommerceproject1Application.class, args);
+	}
+
+}
